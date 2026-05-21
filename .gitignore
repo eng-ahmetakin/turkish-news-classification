@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/models/
+outputs/berturk/
+*.joblib
+*.pkl
+.venv/
+venv/
+.idea/
+.vscode/
+

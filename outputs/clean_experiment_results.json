@@ -1,0 +1,538 @@
+{
+  "duplicate_count": 360,
+  "original_shape": [
+    4900,
+    2
+  ],
+  "clean_shape": [
+    4540,
+    2
+  ],
+  "old_split_train_size": 3920,
+  "old_split_test_size": 980,
+  "old_split_leak_count": 119,
+  "old_split_leak_rate": 0.12142857142857143,
+  "clean_train_size": 3632,
+  "clean_test_size": 908,
+  "clean_split_leak_count": 0,
+  "old_eval": {
+    "model": "old_duplicate_split_linear_svm",
+    "accuracy": 0.926530612244898,
+    "macro_precision": 0.9266798154906455,
+    "macro_recall": 0.9265306122448981,
+    "macro_f1": 0.9260522984513153,
+    "weighted_precision": 0.9266798154906455,
+    "weighted_recall": 0.926530612244898,
+    "weighted_f1": 0.9260522984513152,
+    "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.91      0.89      0.90       140\n     ekonomi       0.91      0.82      0.86       140\n      kultur       0.96      0.96      0.96       140\n      saglik       0.94      0.97      0.95       140\n     siyaset       0.89      0.95      0.92       140\n        spor       0.98      0.97      0.97       140\n   teknoloji       0.91      0.91      0.91       140\n\n    accuracy                           0.93       980\n   macro avg       0.93      0.93      0.93       980\nweighted avg       0.93      0.93      0.93       980\n",
+    "confusion_matrix": [
+      [
+        125,
+        1,
+        2,
+        3,
+        6,
+        0,
+        3
+      ],
+      [
+        8,
+        115,
+        1,
+        2,
+        8,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        135,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        136,
+        0,
+        0,
+        2
+      ],
+      [
+        3,
+        3,
+        0,
+        1,
+        133,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        136,
+        2
+      ],
+      [
+        1,
+        4,
+        3,
+        3,
+        0,
+        1,
+        128
+      ]
+    ]
+  },
+  "summary": [
+    {
+      "model": "soft_voting_lr_calibrated_svm_lightgbm",
+      "accuracy": 0.9151982378854625,
+      "macro_precision": 0.9154906850013381,
+      "macro_recall": 0.9162833941295069,
+      "macro_f1": 0.9158433228756316,
+      "weighted_precision": 0.9150690216224365,
+      "weighted_recall": 0.9151982378854625,
+      "weighted_f1": 0.915092525153854
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "accuracy": 0.9140969162995595,
+      "macro_precision": 0.9152945352246853,
+      "macro_recall": 0.9150545629660857,
+      "macro_f1": 0.9150491231585569,
+      "weighted_precision": 0.9143157671926192,
+      "weighted_recall": 0.9140969162995595,
+      "weighted_f1": 0.9140754465386298
+    },
+    {
+      "model": "hard_voting_lr_svm_lightgbm",
+      "accuracy": 0.9118942731277533,
+      "macro_precision": 0.9129522685516598,
+      "macro_recall": 0.9127464484703641,
+      "macro_f1": 0.9128318619106996,
+      "weighted_precision": 0.9119797434881746,
+      "weighted_recall": 0.9118942731277533,
+      "weighted_f1": 0.9119187354202413
+    },
+    {
+      "model": "tfidf_logistic_regression",
+      "accuracy": 0.9074889867841409,
+      "macro_precision": 0.9086822065707254,
+      "macro_recall": 0.9084263363104712,
+      "macro_f1": 0.9085311807625703,
+      "weighted_precision": 0.907689877229365,
+      "weighted_recall": 0.9074889867841409,
+      "weighted_f1": 0.9075662893602275
+    },
+    {
+      "model": "tfidf_lightgbm",
+      "accuracy": 0.8832599118942731,
+      "macro_precision": 0.8854719459442765,
+      "macro_recall": 0.8845989225005381,
+      "macro_f1": 0.8847389680354402,
+      "weighted_precision": 0.8843341303467191,
+      "weighted_recall": 0.8832599118942731,
+      "weighted_f1": 0.8834977011863387
+    }
+  ],
+  "details": [
+    {
+      "model": "tfidf_logistic_regression",
+      "accuracy": 0.9074889867841409,
+      "macro_precision": 0.9086822065707254,
+      "macro_recall": 0.9084263363104712,
+      "macro_f1": 0.9085311807625703,
+      "weighted_precision": 0.907689877229365,
+      "weighted_recall": 0.9074889867841409,
+      "weighted_f1": 0.9075662893602275,
+      "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.90      0.89      0.89       135\n     ekonomi       0.86      0.87      0.87       138\n      kultur       0.91      0.92      0.92       113\n      saglik       0.94      0.92      0.93       127\n     siyaset       0.89      0.91      0.90       138\n        spor       0.98      0.97      0.97       127\n   teknoloji       0.88      0.88      0.88       130\n\n    accuracy                           0.91       908\n   macro avg       0.91      0.91      0.91       908\nweighted avg       0.91      0.91      0.91       908\n",
+      "confusion_matrix": [
+        [
+          120,
+          4,
+          2,
+          2,
+          6,
+          0,
+          1
+        ],
+        [
+          6,
+          120,
+          3,
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          104,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          2,
+          117,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          1,
+          125,
+          0,
+          5
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          2,
+          123,
+          0
+        ],
+        [
+          2,
+          4,
+          3,
+          4,
+          1,
+          1,
+          115
+        ]
+      ]
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "accuracy": 0.9140969162995595,
+      "macro_precision": 0.9152945352246853,
+      "macro_recall": 0.9150545629660857,
+      "macro_f1": 0.9150491231585569,
+      "weighted_precision": 0.9143157671926192,
+      "weighted_recall": 0.9140969162995595,
+      "weighted_f1": 0.9140754465386298,
+      "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.91      0.87      0.89       135\n     ekonomi       0.88      0.88      0.88       138\n      kultur       0.92      0.92      0.92       113\n      saglik       0.94      0.94      0.94       127\n     siyaset       0.89      0.91      0.90       138\n        spor       0.98      0.98      0.98       127\n   teknoloji       0.89      0.90      0.89       130\n\n    accuracy                           0.91       908\n   macro avg       0.92      0.92      0.92       908\nweighted avg       0.91      0.91      0.91       908\n",
+      "confusion_matrix": [
+        [
+          117,
+          5,
+          2,
+          2,
+          7,
+          0,
+          2
+        ],
+        [
+          4,
+          122,
+          3,
+          0,
+          5,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          104,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          2,
+          119,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          5,
+          0,
+          1,
+          126,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          125,
+          0
+        ],
+        [
+          1,
+          4,
+          2,
+          4,
+          1,
+          1,
+          117
+        ]
+      ]
+    },
+    {
+      "model": "tfidf_lightgbm",
+      "accuracy": 0.8832599118942731,
+      "macro_precision": 0.8854719459442765,
+      "macro_recall": 0.8845989225005381,
+      "macro_f1": 0.8847389680354402,
+      "weighted_precision": 0.8843341303467191,
+      "weighted_recall": 0.8832599118942731,
+      "weighted_f1": 0.8834977011863387,
+      "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.81      0.87      0.84       135\n     ekonomi       0.88      0.85      0.86       138\n      kultur       0.89      0.91      0.90       113\n      saglik       0.93      0.88      0.91       127\n     siyaset       0.86      0.86      0.86       138\n        spor       0.95      0.95      0.95       127\n   teknoloji       0.88      0.87      0.87       130\n\n    accuracy                           0.88       908\n   macro avg       0.89      0.88      0.88       908\nweighted avg       0.88      0.88      0.88       908\n",
+      "confusion_matrix": [
+        [
+          117,
+          3,
+          4,
+          1,
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          117,
+          2,
+          1,
+          7,
+          1,
+          4
+        ],
+        [
+          4,
+          2,
+          103,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          112,
+          1,
+          0,
+          6
+        ],
+        [
+          9,
+          3,
+          2,
+          1,
+          119,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          4,
+          121,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          3,
+          1,
+          1,
+          113
+        ]
+      ]
+    },
+    {
+      "model": "hard_voting_lr_svm_lightgbm",
+      "accuracy": 0.9118942731277533,
+      "macro_precision": 0.9129522685516598,
+      "macro_recall": 0.9127464484703641,
+      "macro_f1": 0.9128318619106996,
+      "weighted_precision": 0.9119797434881746,
+      "weighted_recall": 0.9118942731277533,
+      "weighted_f1": 0.9119187354202413,
+      "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.90      0.89      0.90       135\n     ekonomi       0.88      0.88      0.88       138\n      kultur       0.92      0.92      0.92       113\n      saglik       0.94      0.93      0.93       127\n     siyaset       0.89      0.91      0.90       138\n        spor       0.98      0.98      0.98       127\n   teknoloji       0.88      0.88      0.88       130\n\n    accuracy                           0.91       908\n   macro avg       0.91      0.91      0.91       908\nweighted avg       0.91      0.91      0.91       908\n",
+      "confusion_matrix": [
+        [
+          120,
+          4,
+          2,
+          2,
+          6,
+          0,
+          1
+        ],
+        [
+          4,
+          122,
+          3,
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          104,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          118,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          1,
+          125,
+          0,
+          5
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          124,
+          0
+        ],
+        [
+          3,
+          4,
+          2,
+          4,
+          1,
+          1,
+          115
+        ]
+      ]
+    },
+    {
+      "model": "soft_voting_lr_calibrated_svm_lightgbm",
+      "accuracy": 0.9151982378854625,
+      "macro_precision": 0.9154906850013381,
+      "macro_recall": 0.9162833941295069,
+      "macro_f1": 0.9158433228756316,
+      "weighted_precision": 0.9150690216224365,
+      "weighted_recall": 0.9151982378854625,
+      "weighted_f1": 0.915092525153854,
+      "classification_report": "              precision    recall  f1-score   support\n\n       dunya       0.91      0.90      0.90       135\n     ekonomi       0.89      0.88      0.89       138\n      kultur       0.91      0.93      0.92       113\n      saglik       0.94      0.93      0.93       127\n     siyaset       0.91      0.90      0.90       138\n        spor       0.98      0.99      0.98       127\n   teknoloji       0.88      0.88      0.88       130\n\n    accuracy                           0.92       908\n   macro avg       0.92      0.92      0.92       908\nweighted avg       0.92      0.92      0.92       908\n",
+      "confusion_matrix": [
+        [
+          121,
+          4,
+          2,
+          2,
+          5,
+          0,
+          1
+        ],
+        [
+          3,
+          122,
+          3,
+          0,
+          4,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          105,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          118,
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          4,
+          0,
+          1,
+          124,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          126,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          4,
+          1,
+          1,
+          115
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    "dunya",
+    "ekonomi",
+    "kultur",
+    "saglik",
+    "siyaset",
+    "spor",
+    "teknoloji"
+  ],
+  "best_model": "soft_voting_lr_calibrated_svm_lightgbm"
+}
